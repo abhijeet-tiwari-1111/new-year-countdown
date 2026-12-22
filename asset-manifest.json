@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/new-year-countdown/static/css/main.52b0f3a4.css",
+    "main.js": "/new-year-countdown/static/js/main.5e816854.js",
+    "static/js/453.3e679f02.chunk.js": "/new-year-countdown/static/js/453.3e679f02.chunk.js",
+    "index.html": "/new-year-countdown/index.html",
+    "main.52b0f3a4.css.map": "/new-year-countdown/static/css/main.52b0f3a4.css.map",
+    "main.5e816854.js.map": "/new-year-countdown/static/js/main.5e816854.js.map",
+    "453.3e679f02.chunk.js.map": "/new-year-countdown/static/js/453.3e679f02.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.52b0f3a4.css",
+    "static/js/main.5e816854.js"
+  ]
+}
